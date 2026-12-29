@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --bg:#fff; --card:#fff; --text:#202a35; --muted:#526477; --line:#dfe5ed; --blue:#126cf4; --soft:#e8f1ff; }
+.dark { --bg:#101d2c; --card:#18293b; --text:#edf4fc; --muted:#a9bbcf; --line:#2b415a; --blue:#5b9cff; --soft:#1d3554; }
+body { background:var(--bg); color:var(--text); font-family:'Segoe UI',Inter,sans-serif; }
+h1 { @apply text-3xl font-bold tracking-tight; } h2 { @apply text-xl font-semibold; }
+:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
+.card { background:var(--card); border:1px solid var(--line); @apply rounded-2xl p-5 space-y-3; }
+.btn { background:var(--blue); @apply rounded-full px-5 py-2 font-semibold text-white disabled:opacity-40; }
+.alt { background:var(--soft); color:var(--text); @apply rounded-full px-5 py-2 font-medium; }
+.field { background:var(--card); border:1px solid var(--line); @apply rounded-xl px-3 py-2 w-full; }
+.muted { color:var(--muted); } .ok { color:#079d72; }
+.row { @apply flex flex-wrap items-center gap-2; }
+.marquee { display:inline-block; white-space:nowrap; animation:slide 22s linear infinite; }
+@keyframes slide { to { transform:translateX(-50%) } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation:none; white-space:normal; } }
+html { scroll-behavior:smooth; }
